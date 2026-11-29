@@ -2,8 +2,7 @@
 
 rebar3-purifier keeps rebar3's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 It supports x86_64-linux and aarch64-linux.
 
